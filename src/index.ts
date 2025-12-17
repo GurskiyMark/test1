@@ -1,9 +1,8 @@
-import express, {Request, Response} from 'express';
-import { productRouter } from './router';
+import {Request, Response} from 'express';
+import { app } from './app';
 
-const app = express();
-app.use(express.json());
-app.use('/products',productRouter)
+
+
 const PORT = process.env.PORT || 3333;
 
 app.get(`/`, (req: Request, res: Response) =>{
